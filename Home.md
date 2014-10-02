@@ -9,7 +9,12 @@ The script was successfully tested with the following Zabbix versions:
 
 If this script works for you and your Zabbix version isn't listed - please tell me: github@jebecs.de.
 
-# Files
+## Download
+You can download the latest version here:
+
+https://raw.githubusercontent.com/maxhq/zabbix-backup/master/zabbix-mysql-backupconf.sh
+
+# Files in repository
 ## zabbix-mysql-backupconf.sh
 The Zabbix backup script for MySQL databases.
 
