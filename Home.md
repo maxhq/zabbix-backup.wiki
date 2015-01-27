@@ -15,6 +15,12 @@ You can download the latest version here:
 
 https://raw.githubusercontent.com/maxhq/zabbix-backup/master/zabbix-mysql-dump
 
+**Changes in version 0.7.1 (2015-01-27):**
+* All settings are now done via commandline arguments (no hardcoded server, user etc. anymore)
+* The IP or hostname of the database server is included in the backup filename
+* The script now stops if the database password is wrong
+* The script name ;-)
+
 # Files in repository
 ## zabbix-mysql-dump
 The Zabbix backup script for MySQL databases.
