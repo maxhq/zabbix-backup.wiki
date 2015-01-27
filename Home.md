@@ -21,4 +21,4 @@ The Zabbix backup script for MySQL databases.
 
 ## get-table-list.pl
 Helper Perl script that shows all database tables that have ever been used in Zabbix (since 1.3.1).
-It querys the Zabbix Subversion repository to fetch the informations.
+It queries the Zabbix Subversion repository to fetch the informations.
