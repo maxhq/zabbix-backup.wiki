@@ -13,10 +13,10 @@ If this script works for you and your Zabbix version isn't listed - please tell 
 ## Download
 You can download the latest version here:
 
-https://raw.githubusercontent.com/maxhq/zabbix-backup/master/zabbix-mysql-backupconf.sh
+https://raw.githubusercontent.com/maxhq/zabbix-backup/master/zabbix-mysql-dump
 
 # Files in repository
-## zabbix-mysql-backupconf.sh
+## zabbix-mysql-dump
 The Zabbix backup script for MySQL databases.
 
 ## get-table-list.pl
