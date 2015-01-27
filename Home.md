@@ -21,10 +21,18 @@ https://raw.githubusercontent.com/maxhq/zabbix-backup/master/zabbix-mysql-dump
 * The script now stops if the database password is wrong
 * The script name ;-)
 
-# Files in repository
-## zabbix-mysql-dump
-The Zabbix backup script for MySQL databases.
+## Usage
 
-## get-table-list.pl
-Helper Perl script that shows all database tables that have ever been used in Zabbix (since 1.3.1).
-It queries the Zabbix Subversion repository to fetch the informations.
+Just call the script without any arguments to see a usage description:
+
+    ./zabbix-mysql-dump
+
+# Files in repository
+* **zabbix-mysql-dump**
+
+  The script to backup a Zabbix MySQL database
+
+* **get-table-list.pl**
+
+  Helper Perl script that shows all database tables that have ever been used in Zabbix (since 1.3.1).
+  It queries the Zabbix Subversion repository to fetch the informations.
