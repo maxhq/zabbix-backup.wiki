@@ -5,6 +5,7 @@ The script distincts between configuration and mass data tables. Tables holding 
 
 The script was successfully tested with the following Zabbix versions:
 * 2.4.0
+* 2.2.5
 * 2.0.0
 
 If this script works for you and your Zabbix version isn't listed - please tell me: github@jebecs.de.
