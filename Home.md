@@ -15,6 +15,14 @@ You can download the latest version here:
 
 https://raw.githubusercontent.com/maxhq/zabbix-backup/master/zabbix-mysql-dump
 
+**Changes in version 0.7.2 (2016-01-22):**
+* New option -c to use MySQL config file for credentials etc. (idea by [dschneller](https://github.com/dschneller))
+* New option -r to rotate backup files ([#3](https://github.com/maxhq/zabbix-backup/pull/3) by [dschneller](https://github.com/dschneller))
+* New option -q for quiet mode ([#3](https://github.com/maxhq/zabbix-backup/pull/3) by [dschneller](https://github.com/dschneller))
+* Include Zabbix database version in dump filename
+* Default output is now the current working directory instead of the script directory
+* Script should now also run when invoked by other scripts ([#4](https://github.com/maxhq/zabbix-backup/pull/4) by [dumol](https://github.com/dumol))
+
 **Changes in version 0.7.1 (2015-01-27):**
 * All settings are now done via commandline arguments (no hardcoded server, user etc. anymore)
 * The IP or hostname of the database server is included in the backup filename
