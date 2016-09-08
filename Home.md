@@ -17,9 +17,6 @@ Download the latest (stable) release here:
 
 https://github.com/maxhq/zabbix-backup/releases/latest
 
-**Changes in version 0.8.1 (2016-07-11):**
-* Ruslan Ohitin added the new Zabbix 3.0.3 tables
-
 ## Usage
 
 Just call the script without any arguments to see a usage description:
