@@ -1,7 +1,7 @@
 # What is it?
 This is a database backup script for all Zabbix versions from 1.3.1 up to 3.0.3.
 
-The script distincts between configuration and mass data tables. Tables holding configuration data will be fully backuped while for mass data tables only the table schema is stored. This way you have a small backup of your complete configuration and in case of disaster "only" loose your item history.
+The script distincts between configuration and mass data tables. Tables holding configuration data will be fully backuped while for mass data tables (events, history, trends, ...) only the table schema is stored. This way you have a small backup of your complete configuration and in case of disaster "only" loose your item history.
 
 The script was successfully tested with the following Zabbix versions:
 * 3.0.3 (ruslan-ohitin)
