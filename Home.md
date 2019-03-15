@@ -24,12 +24,12 @@ https://github.com/maxhq/zabbix-backup/releases/latest
 
 ## Usage
 
-Just call the script without any arguments to see a usage description:
+To see a usage description call like this:
 
-    ./zabbix-mysql-dump
+    ./zabbix-dump -h
 
 # Files in repository
-* **zabbix-mysql-dump**
+* **zabbix-dump**
 
   The script to backup a Zabbix MySQL database
 
