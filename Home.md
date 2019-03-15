@@ -24,7 +24,7 @@ https://github.com/maxhq/zabbix-backup/releases/latest
 
 ## Usage
 
-To see a usage description call like this:
+To see a usage description call the script like this:
 
     ./zabbix-dump -h
 
