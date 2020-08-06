@@ -38,4 +38,4 @@ To see a usage description call the script like this:
 * **get-table-list.pl**
 
   Helper Perl script that shows all database tables that have ever been used in Zabbix (since 1.3.1).
-  It queries the Zabbix Subversion repository to fetch the informations.
+  It queries the Zabbix Git repository to fetch the informations.
